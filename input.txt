@@ -1,0 +1,5 @@
+The quick brown fox jumps over the lazy dog.
+Python is a powerful programming language.
+Programming helps solve complex problems.
+Practice makes perfect in coding.
+Files are essential for data storage.
